@@ -1,19 +1,11 @@
 public class Objetos {
-   private String elementos;
-   private int cantidad;
+    private String nombre;
 
-    public Objetos(String elementos, int cantidad) {
-        this.elementos = elementos;
-        this.cantidad = cantidad;
+    public Objetos(String nombre) {
+        this.nombre = nombre;
     }
 
-    public String getElementos() {
-        return elementos;
+    public String getNombre() {
+        return nombre;
     }
-
-    public int getCantidad() {
-        return getCantidad();
-    }
-
-
 }
